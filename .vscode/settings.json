@@ -1,0 +1,12 @@
+{
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "less.lint.unknownAtRules": "ignore",
+  "css.customData": [".vscode/css-custom-data.json"],
+  "markdownlint.config": {
+    "MD012": false,
+    "MD040": false,
+    "MD041": false
+  },
+  "markdownlint.ignore": ["LICENSE"]
+}
