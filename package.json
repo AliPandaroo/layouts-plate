@@ -1,0 +1,75 @@
+{
+  "name": "layouts-plate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "src"
+  ],
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "lint:fix": "next lint --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf node_modules .next"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^2.5.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@next/eslint-plugin-next": "^15.1.6",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@trivago/prettier-plugin-sort-imports": "^6.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "^15.1.6",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "globals": "^15.14.0",
+    "prettier": "^3.4.2",
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "prettier-plugin-tailwindcss": "^0.6.9",
+    "tailwindcss": "^4.0.0",
+    "typescript": "~5.7.2",
+    "typescript-eslint": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "keywords": [
+    "layouts",
+    "plate",
+    "nextjs",
+    "tailwindcss",
+    "typescript",
+    "eslint",
+    "prettier",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "atomic-design",
+    "ui-components",
+    "layout-components",
+    "component-library",
+    "frontend",
+    "web-development"
+  ],
+  "author": "Ali Pandaroo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AliPandaroo/layouts-plate.git"
+  }
+}

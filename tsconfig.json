@@ -1,0 +1,48 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@app/*": ["./src/app/*"],
+
+      "@features/*": ["./src/features/*"],
+
+      "@assets/*": ["./src/shared/assets/*"],
+      "@components/*": ["./src/shared/components/*"],
+      "@configs/*": ["./src/shared/configs/*"],
+      "@constants/*": ["./src/shared/constants/*"],
+      "@hooks/*": ["./src/shared/libs/*"],
+      "@libs/*": ["./src/shared/libs/*"],
+      "@locales/*": ["./src/shared/locales/*"],
+      "@providers/*": ["./src/shared/providers/*"],
+      "@services/*": ["./src/shared/services/*"],
+      "@stores/*": ["./src/shared/stores/*"],
+      "@types/*": ["./src/shared/types/*"],
+      "@styles/*": ["./src/shared/styles/*"],
+      "@utils/*": ["./src/shared/utils/*"],
+      "@shared/*": ["./src/shared/*"],
+
+      "@screens/*": ["./src/screens/*"],
+
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

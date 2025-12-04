@@ -1,0 +1,42 @@
+{
+  "semi": true,
+  "trailingComma": "es5",
+  "singleQuote": true,
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "plugins": [
+    "prettier-plugin-organize-imports",
+    "@trivago/prettier-plugin-sort-imports",
+    "prettier-plugin-tailwindcss"
+  ],
+  "importOrder": [
+    "^react",
+    "^react-dom",
+
+    "^@styles/(.*)$",
+    "^@assets/(.*)$",
+    "^@types/(.*)$",
+    "^@constants/(.*)$",
+    "^@locales/(.*)$",
+    "^@configs/(.*)$",
+    "^@utils/(.*)$",
+    "^@libs/(.*)$",
+    "^@providers/(.*)$",
+    "^@stores/(.*)$",
+    "^@hooks/(.*)$",
+    "^@components/(.*)$",
+    "^@shared/(.*)$",
+
+    "^@screens/(.*)$",
+
+    "^@features/(.*)$",
+
+    "^@app/(.*)$",
+
+    "^[./]"
+  ],
+  "importOrderSeparation": true,
+  "importOrderSortSpecifiers": true,
+  "tailwindFunctions": ["clsx", "cn", "classnames"]
+}
